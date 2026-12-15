@@ -34,7 +34,7 @@
 
 ## ปัญหาที่ 1 ส่องคำร้องขอ
 
-**เว็บไซต์ที่ใช้:** [ชื่อเว็บไซต์] — <[://https...](https://www.nike.com/th/?cp=43541719207_search_%7Cth%7CCore+Brand+-+Core+Brand+-+General+-+TH_TH%7CGOOGLE%7Cnike&gclsrc=aw.ds&gad_source=1&gad_campaignid=1737309555&gbraid=0AAAAADLM_Zm0_PDzyxtMeyG3R3R72m1lw&gclid=Cj0KCQiAxP7YBhDGARIsAGY43cPRW96UbVSX0lw59FsfSD_W4EQqMlq7j7IRF5oSuoWKC90Zy__MPGYaAmE0EALw_wcB)>
+**เว็บไซต์ที่ใช้:** [ชื่อเว็บไซต์] — <[https://www.nike.com/th/?cp=43541719207_search_%7Cth%7CCore+Brand+-+Core+Brand+-+General+-+TH_TH%7CGOOGLE%7Cnike&gclsrc=aw.ds&gad_source=1&gad_campaignid=1737309555&gbraid=0AAAAADLM_Zm0_PDzyxtMeyG3R3R72m1lw&gclid=Cj0KCQiAxP7YBhDGARIsAGY43cPRW96UbVSX0lw59FsfSD_W4EQqMlq7j7IRF5oSuoWKC90Zy__MPGYaAmE0EALw_wcB]>
 
 ### 1.1 คำร้องขอที่บันทึกจาก DevTools (แท็บ Network)
 
