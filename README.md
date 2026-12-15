@@ -134,13 +134,20 @@
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
 - **ลิงก์ Repository:** <https://github.com/[ชื่อผู้ใช้]/itm231-lab01>
-- **จำนวน commit:** ...
+- **จำนวน commit:** 10
 
 ผลจาก `git log --oneline`:
 
-```text
-วางผลลัพธ์ที่นี่
-```
+PS C:\xampp\htdocs\itm231-lab01\itm231-lab01> git log --oneline
+e84c2cb (HEAD -> main, origin/main, origin/HEAD) เพิ่มรูป
+7698aea Add files via upload
+54444a9 รอเพิ่มรูป.md
+0dad939 Add files via upload
+316966f ทำถึง 5.2.md
+175e51f ชื่อ ข้อ 4.md
+3561abc itm052. ทำข้อ 4.md
+c16c443 Add files via upload
+PS C:\xampp\htdocs\itm231-lab01\itm231-lab01> 
 
 ตรวจตนเองก่อนส่ง:
 
